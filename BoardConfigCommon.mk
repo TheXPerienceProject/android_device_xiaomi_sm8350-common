@@ -176,6 +176,7 @@ VENDOR_SECURITY_PATCH := 2025-11-01
 BOOT_SECURITY_PATCH := $(VENDOR_SECURITY_PATCH)
 
 # Sepolicy
+include device/xperience/sepolicy/libion/sepolicy.mk
 include device/qcom/sepolicy_vndr/SEPolicy.mk
 #include packages/apps/GameBar/sepolicy/SEPolicy.mk
 
