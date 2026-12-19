@@ -222,7 +222,6 @@ vendor/lib64/libdisplayfeatureservice.so
 vendor/lib64/libmi-stc-HW-modulate.so
 vendor/lib64/libmiXmlParser.so
 vendor/lib64/libtinyxml.so
-vendor/lib64/vendor.xiaomi.hardware.displayfeature@1.0.so;MODULE_SUFFIX=_vendor
 
 # DPM
 system/framework/tcmclient.jar
@@ -591,7 +590,6 @@ vendor/lib/libsn100u_fw.so:vendor/lib64/libsn100u_fw.so
 vendor/bin/nv_mac
 
 # OMX
-vendor/lib/libstagefright_flacdec.so;MODULE_SUFFIX=_vendor
 vendor/lib/libstagefright_soft_aacdec.so;MODULE_SUFFIX=_vendor
 vendor/lib/libstagefright_soft_aacenc.so;MODULE_SUFFIX=_vendor
 vendor/lib/libstagefright_soft_amrdec.so;MODULE_SUFFIX=_vendor
