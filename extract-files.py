@@ -69,6 +69,28 @@ blob_fixups: blob_fixups_user_type = {
         .add_line_if_missing('gettid: 1'),
     'system_ext/etc/seccomp_policy/perfservice.policy': blob_fixup()
         .add_line_if_missing('lseek: 1'),
+    'vendor/etc/seccomp_policy/qcrilnr@2.0.policy': blob_fixup()
+        .regex_replace(r'^prctl:.*$', 'prctl: 1')
+        .add_line_if_missing('fchmod: 1')
+        .add_line_if_missing('eventfd2: 1')
+        .add_line_if_missing('sysinfo: 1')
+        .add_line_if_missing('rseq: 1')
+        .add_line_if_missing('membarrier: 1')
+        .add_line_if_missing('faccessat2: 1')
+        .add_line_if_missing('statx: 1')
+        .add_line_if_missing('epoll_pwait2: 1')
+        .add_line_if_missing('clock_nanosleep: 1')
+        .add_line_if_missing('set_robust_list: 1')
+        .add_line_if_missing('get_robust_list: 1')
+        .add_line_if_missing('prlimit64: 1')
+        .add_line_if_missing('sched_yield: 1')
+        .add_line_if_missing('mkdirat: 1')
+        .add_line_if_missing('renameat: 1')
+        .add_line_if_missing('renameat2: 1')
+        .add_line_if_missing('fsync: 1')
+        .add_line_if_missing('getppid: 1')
+        .add_line_if_missing('clone3: 1')
+        .add_line_if_missing('fchmodat2: 1'),
     'vendor/etc/msm_irqbalance.conf': blob_fixup()
         .regex_replace('IGNORED_IRQ=27,23,38', 'IGNORED_IRQ=27,23,38,115,332'),
     ('vendor/lib/c2.dolby.client.so', 'vendor/lib64/c2.dolby.client.so'): blob_fixup()
