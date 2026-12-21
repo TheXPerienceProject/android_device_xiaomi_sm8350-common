@@ -71,6 +71,9 @@ blob_fixups: blob_fixups_user_type = {
         .add_line_if_missing('lseek: 1'),
     'vendor/etc/seccomp_policy/qcrilnr@2.0.policy': blob_fixup()
         .regex_replace(r'^prctl:.*$', 'prctl: 1')
+        .regex_replace(r'^socket:.*$', 'socket: 1')
+        .regex_replace(r'^mmap:.*$', 'mmap: 1')
+        .regex_replace(r'^mprotect:.*$', 'mprotect: 1')
         .add_line_if_missing('fchmod: 1')
         .add_line_if_missing('eventfd2: 1')
         .add_line_if_missing('sysinfo: 1')
