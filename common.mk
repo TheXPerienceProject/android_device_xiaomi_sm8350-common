@@ -828,7 +828,8 @@ PRODUCT_PACKAGES += \
 
 # WiFi firmware symlinks
 PRODUCT_PACKAGES += \
-    firmware_WCNSS_qcom_cfg.ini_symlink
+    firmware_WCNSS_qcom_cfg.ini_symlink \
+    firmware_qca6750_WCNSS_qcom_cfg.ini_symlink
 
 PRODUCT_ODM_PROPERTIES += \
     ro.secure=0 \
