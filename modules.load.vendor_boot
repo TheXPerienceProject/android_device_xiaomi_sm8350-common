@@ -228,3 +228,5 @@ wsa883x_dlkm.ko
 machine_dlkm.ko
 msm_hfi_core.ko
 coresight.ko
+goodix_berlin_core.ko
+goodix_berlin_spi.ko

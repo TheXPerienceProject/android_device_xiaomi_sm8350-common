@@ -195,3 +195,5 @@ subsys_compat.ko
 usbrole.ko
 xiaomi_fp.ko
 xiaomi_touch.ko
+goodix_berlin_core.ko
+goodix_berlin_spi.ko
