@@ -101,6 +101,7 @@ TARGET_KERNEL_PLATFORM_TARGET := sm8350
 TARGET_KERNEL_SOURCE := vendor/xiaomi/sm8350-build
 TARGET_KERNEL_VERSION := 6.18
 TARGET_KERNEL_MIXED_MODE := false
+$(call soong_config_set,rmnetctl,old_rmnet_data,false)
 
 BOARD_KERNEL_CMDLINE += androidboot.hardware=qcom
 BOARD_KERNEL_CMDLINE += androidboot.usbcontroller=a600000.dwc3
