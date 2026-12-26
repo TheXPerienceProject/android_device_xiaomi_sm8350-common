@@ -127,8 +127,9 @@ BOARD_VENDOR_KERNEL_MODULES_LOAD := $(strip $(shell cat $(COMMON_PATH)/modules.l
 BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(strip $(shell cat $(COMMON_PATH)/modules.load.vendor_boot))
 BOOT_KERNEL_MODULES := $(BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD)
 
-BOARD_RECOVERY_KERNEL_MODULES_LOAD := $(strip $(shell cat $(COMMON_PATH)/modules.load.recovery))
-RECOVERY_KERNEL_MODULES := $(BOARD_RECOVERY_KERNEL_MODULES_LOAD)
+# Recovery shares vendor_boot's ramdisk on header v3, so avoid packing modules twice
+BOARD_RECOVERY_KERNEL_MODULES_LOAD :=
+RECOVERY_KERNEL_MODULES :=
 
 # Partitions
 BOARD_FLASH_BLOCK_SIZE := 131072
