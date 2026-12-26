@@ -77,6 +77,7 @@ videocc-sc7280.ko
 qcom-cpufreq-hw.ko
 reboot-mode.ko
 qti-fixed-regulator.ko
+msm_gpi.ko
 msm_geni_serial.ko
 phy-generic.ko
 phy-msm-ssusb-qmp.ko
