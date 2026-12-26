@@ -183,3 +183,15 @@ wsa883x_dlkm.ko
 wsa_macro_dlkm.ko
 snd-soc-tfa98xx.ko
 machine_dlkm.ko
+btpower.ko
+bt_fm_slim.ko
+frpc-adsprpc.ko
+ioncompat.ko
+mi_thermal.ko
+msm-vidc.ko
+sched-cass.ko
+sched-wlt.ko
+subsys_compat.ko
+usbrole.ko
+xiaomi_fp.ko
+xiaomi_touch.ko
