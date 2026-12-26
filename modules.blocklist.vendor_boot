@@ -1,0 +1,4 @@
+# SPDX-License-Identifier: GPL-2.0-only
+blocklist qcom_wdt_core
+blocklist qcom_soc_wdt
+blocklist tz_log_dlkm
