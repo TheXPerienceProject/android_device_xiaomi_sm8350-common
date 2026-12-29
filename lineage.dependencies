@@ -1,0 +1,26 @@
+[
+  {
+    "type": "kernel",
+    "version": "6.18"
+  },
+  {
+    "repository": "android_kernel_xiaomi_sm8350-6.18",
+    "target_path": "kernel/platform/kernel-6.18/vendor/xiaomi/sm8350-kernel"
+  },
+  {
+    "repository": "android_kernel_xiaomi_sm8350-build-6.18",
+    "target_path": "kernel/platform/kernel-6.18/vendor/xiaomi/sm8350-build"
+  },
+  {
+    "repository": "android_kernel_xiaomi_sm8350-modules-6.18",
+    "target_path": "kernel/platform/kernel-6.18/vendor/xiaomi/sm8350-modules"
+  },
+  {
+    "repository": "android_kernel_xiaomi_sm8350-devicetrees-6.18",
+    "target_path": "kernel/platform/kernel-6.18/vendor/xiaomi/devicetrees-build"
+  },
+  {
+    "repository": "android_hardware_xiaomi",
+    "target_path": "hardware/xiaomi"
+  }
+]
