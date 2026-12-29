@@ -1,2 +1,3 @@
 allow mediacodec vendor_audio_prop:file read;
+allow mediacodec vendor_sysfs_kgsl:lnk_file read;
 
