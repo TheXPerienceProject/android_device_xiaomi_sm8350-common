@@ -88,4 +88,5 @@ usb_f_qdss.ko
 snd-soc-tfa98xx.ko
 wsa883x_dlkm.ko
 machine_dlkm.ko
+usb-audio-qmi-svc.ko
 coresight.ko
